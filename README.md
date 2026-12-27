@@ -53,7 +53,7 @@
 
 ### 方式二：从源码运行
 ```powershell
-git clone <你的仓库地址>
+git clone https://github.com/chidori25252yuri/ZenBox.git
 cd ZenBox
 python -m venv .venv
 .\.venv\Scripts\pip install -r requirements.txt
@@ -95,3 +95,4 @@ ZenBox/
 - 本工具为开源免费的本地 Mod 管理器，不包含任何收费功能、闭源热更新或联网遥测。
 - 请勿在公开平台发布带有右下角个人 UID 的 Mod 游戏截图；通过官方启动器进入游戏即可随时恢复纯净原版。
 - 所有 Mod 资源版权归 GameBanana 及原作者所有。
+
