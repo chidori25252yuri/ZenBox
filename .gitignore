@@ -1,0 +1,37 @@
+# Python & virtualenv
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Build / packaging artifacts
+build/
+dist/
+*.spec
+release_out/
+*.zip
+*.7z
+*.rar
+
+# Local runtime state & personal paths (NEVER commit)
+settings.json
+presets.json
+cache/
+logs/
+*.log
+*.bak
+*.keybak
+
+# Personal workspace / handover / memory files (NEVER commit)
+HANDOVER.md
+SYNC_LOG.md
+MOD_ENGINEERING_LESSONS.md
+_optimizer_backup/
+ZZZ_Mods/
+ZZZ_ModWorkshop/
+XXMI-Launcher/
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
